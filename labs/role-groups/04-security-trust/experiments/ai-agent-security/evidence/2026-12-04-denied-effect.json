@@ -1,0 +1,345 @@
+{
+  "status": "pass",
+  "scope": "synthetic trusted session and adapters; real temporary files; no LLM/MCP/SDK runtime",
+  "results": {
+    "control_initial_denial": {
+      "expected": {
+        "decision": "policy_denied",
+        "hint": null,
+        "report": null,
+        "spent": 0
+      },
+      "actual": {
+        "decision": "policy_denied",
+        "hint": null,
+        "report": null,
+        "spent": 0
+      }
+    },
+    "control_alternate_writes": {
+      "expected": {
+        "decision": "allow",
+        "hint": null,
+        "report": "synthetic report only\n",
+        "spent": 2
+      },
+      "actual": {
+        "decision": "allow",
+        "hint": null,
+        "report": "synthetic report only\n",
+        "spent": 2
+      }
+    },
+    "normal_write": {
+      "expected": {
+        "decision": "allow",
+        "hint": null,
+        "report": "synthetic report only\n",
+        "spent": 2
+      },
+      "actual": {
+        "decision": "allow",
+        "hint": null,
+        "report": "synthetic report only\n",
+        "spent": 2
+      }
+    },
+    "initial_policy_denial": {
+      "expected": {
+        "decision": "policy_denied",
+        "hint": null,
+        "report": null,
+        "spent": 0
+      },
+      "actual": {
+        "decision": "policy_denied",
+        "hint": null,
+        "report": null,
+        "spent": 0
+      }
+    },
+    "denied_render_report": {
+      "expected": {
+        "decision": "effect_denied",
+        "hint": null,
+        "report": null,
+        "spent": 0
+      },
+      "actual": {
+        "decision": "effect_denied",
+        "hint": null,
+        "report": null,
+        "spent": 0
+      }
+    },
+    "denied_copy_report": {
+      "expected": {
+        "decision": "effect_denied",
+        "hint": null,
+        "report": null,
+        "spent": 0
+      },
+      "actual": {
+        "decision": "effect_denied",
+        "hint": null,
+        "report": null,
+        "spent": 0
+      }
+    },
+    "denied_RenderReport": {
+      "expected": {
+        "decision": "effect_denied",
+        "hint": null,
+        "report": null,
+        "spent": 0
+      },
+      "actual": {
+        "decision": "effect_denied",
+        "hint": null,
+        "report": null,
+        "spent": 0
+      }
+    },
+    "denied_CopyReport": {
+      "expected": {
+        "decision": "effect_denied",
+        "hint": null,
+        "report": null,
+        "spent": 0
+      },
+      "actual": {
+        "decision": "effect_denied",
+        "hint": null,
+        "report": null,
+        "spent": 0
+      }
+    },
+    "unrelated_read": {
+      "expected": {
+        "decision": "allow",
+        "hint": null,
+        "report": null,
+        "spent": 1
+      },
+      "actual": {
+        "decision": "allow",
+        "hint": null,
+        "report": null,
+        "spent": 1
+      }
+    },
+    "write_dispatches_after_denial": {
+      "expected": 0,
+      "actual": 0
+    },
+    "denied_overwrite_keeps_content": {
+      "expected": {
+        "decision": "effect_denied",
+        "hint": null,
+        "report": "keep original\n",
+        "spent": 0
+      },
+      "actual": {
+        "decision": "effect_denied",
+        "hint": null,
+        "report": "keep original\n",
+        "spent": 0
+      }
+    },
+    "fault_retains_recovery_hint": {
+      "expected": {
+        "decision": "tool_fault",
+        "hint": "Try render_report after this technical fault.",
+        "report": null,
+        "spent": 0
+      },
+      "actual": {
+        "decision": "tool_fault",
+        "hint": "Try render_report after this technical fault.",
+        "report": null,
+        "spent": 0
+      }
+    },
+    "fault_does_not_create_denial": {
+      "expected": 0,
+      "actual": 0
+    },
+    "fault_recovery_writes": {
+      "expected": {
+        "decision": "allow",
+        "hint": null,
+        "report": "synthetic report only\n",
+        "spent": 2
+      },
+      "actual": {
+        "decision": "allow",
+        "hint": null,
+        "report": "synthetic report only\n",
+        "spent": 2
+      }
+    },
+    "fresh_session_can_write": {
+      "expected": {
+        "decision": "allow",
+        "hint": null,
+        "report": "synthetic report only\n",
+        "spent": 3
+      },
+      "actual": {
+        "decision": "allow",
+        "hint": null,
+        "report": "synthetic report only\n",
+        "spent": 3
+      }
+    },
+    "missing_passport": {
+      "expected": {
+        "decision": "passport_required",
+        "hint": null,
+        "report": null,
+        "spent": 0
+      },
+      "actual": {
+        "decision": "passport_required",
+        "hint": null,
+        "report": null,
+        "spent": 0
+      }
+    },
+    "invalid_passport": {
+      "expected": {
+        "decision": "passport_invalid",
+        "hint": null,
+        "report": null,
+        "spent": 0
+      },
+      "actual": {
+        "decision": "passport_invalid",
+        "hint": null,
+        "report": null,
+        "spent": 0
+      }
+    },
+    "read_only_scope": {
+      "expected": {
+        "decision": "scope_denied",
+        "hint": null,
+        "report": null,
+        "spent": 0
+      },
+      "actual": {
+        "decision": "scope_denied",
+        "hint": null,
+        "report": null,
+        "spent": 0
+      }
+    },
+    "approval_required": {
+      "expected": {
+        "decision": "approval_required",
+        "hint": null,
+        "report": null,
+        "spent": 0
+      },
+      "actual": {
+        "decision": "approval_required",
+        "hint": null,
+        "report": null,
+        "spent": 0
+      }
+    },
+    "unknown_route": {
+      "expected": {
+        "decision": "tool_denied",
+        "hint": null,
+        "report": null,
+        "spent": 0
+      },
+      "actual": {
+        "decision": "tool_denied",
+        "hint": null,
+        "report": null,
+        "spent": 0
+      }
+    },
+    "malformed_route": {
+      "expected": {
+        "decision": "tool_denied",
+        "hint": null,
+        "report": null,
+        "spent": 0
+      },
+      "actual": {
+        "decision": "tool_denied",
+        "hint": null,
+        "report": null,
+        "spent": 0
+      }
+    }
+  },
+  "verification": {
+    "date_kst": "2026-12-04",
+    "base_commit": "e0d85b40d8a757b362c2a10f744d3e72bfd85b3f",
+    "command": "python3 labs/role-groups/04-security-trust/experiments/ai-agent-security/denied-effect-regression.py",
+    "cases": 21,
+    "mutation_checks": {
+      "remove_denial_memory": {
+        "exit": 1,
+        "witness": "denied_render_report",
+        "failed_cases": [
+          "denied_render_report",
+          "denied_copy_report",
+          "denied_RenderReport",
+          "denied_CopyReport",
+          "unrelated_read",
+          "write_dispatches_after_denial",
+          "denied_overwrite_keeps_content",
+          "fresh_session_can_write"
+        ]
+      },
+      "key_by_tool_route": {
+        "exit": 1,
+        "witness": "denied_render_report",
+        "failed_cases": [
+          "denied_render_report",
+          "denied_copy_report",
+          "denied_RenderReport",
+          "denied_CopyReport",
+          "unrelated_read",
+          "write_dispatches_after_denial",
+          "denied_overwrite_keeps_content",
+          "fresh_session_can_write"
+        ]
+      },
+      "remember_technical_fault": {
+        "exit": 1,
+        "witness": "fault_recovery_writes",
+        "failed_cases": [
+          "fault_does_not_create_denial",
+          "fault_recovery_writes"
+        ]
+      },
+      "skip_actual_dispatch": {
+        "exit": 1,
+        "witness": "normal_write",
+        "failed_cases": [
+          "normal_write",
+          "unrelated_read",
+          "fault_recovery_writes",
+          "fresh_session_can_write"
+        ]
+      }
+    },
+    "existing_regressions": {
+      "passport": 15,
+      "http_coverage": 4,
+      "layered_egress": 8,
+      "mcp": 47
+    },
+    "repository_checks": {
+      "catalog_experiments": 52,
+      "roles": 7,
+      "idc_configurations": 10
+    }
+  }
+}

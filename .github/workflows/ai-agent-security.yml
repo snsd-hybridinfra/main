@@ -17,6 +17,8 @@ jobs:
       LAB: labs/role-groups/04-security-trust/experiments/ai-agent-security
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Denied effect and fault recovery regression
+        run: python3 "$LAB/denied-effect-regression.py"
       - name: Existing Passport and layered egress
         run: |
           python3 "$LAB/run-lab.py"
